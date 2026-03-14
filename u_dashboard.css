@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #142850, #27496d);
+    color:white;
+    min-height:100vh;
+    background-image: url("photos/u_body.png");
+
+}
+
+/* Top Bar */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+.box{
+    display:flex;
+    align-items:center;
+    background: linear-gradient(to right, #00c6ff, #00f2fe);
+    padding:8px 15px;
+    border-radius:50px;
+    
+}
+.logo-text{
+    display: flex;
+    align-items: center;
+  
+
+}
+.logo-text p{
+    color:whitesmoke;
+    padding-left: 8px;
+    
+    
+}
+
+.logo{
+    width:70px;
+}
+
+.title{
+    color:#00f2fe;
+    font-size:32px;
+    letter-spacing:2px;
+}
+
+.message-icon{
+    font-size:22px;
+    border:2px solid #00f2fe;
+    padding:10px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* Main Layout */
+.main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px;
+}
+
+/* Menu */
+.menu{
+    width:55%;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.menu-item{
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+    padding:18px;
+    border-radius:50px;
+    background: linear-gradient(to right, #00c6ff, #00f2fe);
+    color:white;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.menu-item:hover{
+    transform:scale(1.05);
+}
+
+.arrow{
+    background:rgba(255,255,255,0.3);
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:15px;
+}
+
+
+.logout{
+            background:red;
+            color:white;
+            padding:8px 15px;
+            text-decoration:none;
+            border-radius:10px;
+            height: auto;
+            width: auto;
+        }
+
+        .box p{
+            color: black;
+        }
+/* Responsive */
+@media(max-width:992px){
+
+    .robot img{
+        width:250px;
+        margin-top:30px;
+    }
+    .main{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .menu{
+        width:100%;
+    }
+
+    
+
+    .topbar{
+        flex-direction:column;
+        gap:15px;
+    }
+    
+}
